@@ -1,0 +1,12 @@
+{
+  "name": "morrell-strategy",
+  "owner": { "name": "Morrell Strategy" },
+  "description": "Claude plugins for the Morrell Strategy team",
+  "plugins": [
+    {
+      "name": "morrell",
+      "source": "./plugins/morrell",
+      "description": "Morrell team skills. /morrell:edit-review QCs a final edit from a Frame link against the editor and reviewer checklists."
+    }
+  ]
+}

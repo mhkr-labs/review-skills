@@ -1,0 +1,7 @@
+{
+  "name": "morrell",
+  "version": "1.1.0",
+  "description": "Morrell team skills. /morrell:edit-review QCs a final edit from a Frame.io link: Claude checks the maths, numbers, on-screen text and the edit checklists, and lists anything a person still has to watch. It does not replace the edit review.",
+  "author": { "name": "Morrell Strategy" },
+  "keywords": ["frame.io", "video", "edit", "qc", "checklist"]
+}

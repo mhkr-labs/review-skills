@@ -1,0 +1,15 @@
+{
+  "name": "review-skills",
+  "version": "1.2.0",
+  "description": "Review skills. /review-skills:edit-review QCs a final edit from a Frame.io link: Claude checks the maths, numbers, on-screen text and the edit checklists, and lists anything a person still has to watch. It does not replace the edit review.",
+  "author": {
+    "name": "Review Skills"
+  },
+  "keywords": [
+    "frame.io",
+    "video",
+    "edit",
+    "qc",
+    "checklist"
+  ]
+}

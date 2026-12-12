@@ -1,12 +1,14 @@
 {
-  "name": "morrell-strategy",
-  "owner": { "name": "Morrell Strategy" },
-  "description": "Claude plugins for the Morrell Strategy team",
+  "name": "review-skills",
+  "owner": {
+    "name": "Review Skills"
+  },
+  "description": "Review skills for checking video edits",
   "plugins": [
     {
-      "name": "morrell",
-      "source": "./plugins/morrell",
-      "description": "Morrell team skills. /morrell:edit-review QCs a final edit from a Frame link against the editor and reviewer checklists."
+      "name": "review-skills",
+      "source": "./plugins/review-skills",
+      "description": "/review-skills:edit-review QCs a final edit from a Frame link against the editor and reviewer checklists."
     }
   ]
 }

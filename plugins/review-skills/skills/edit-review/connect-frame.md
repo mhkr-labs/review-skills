@@ -5,7 +5,7 @@ Read this to the person step by step when they want Claude to open Frame links i
 ## In Claude (claude.ai or the Claude desktop app)
 
 1. Open **Customize**, then **Connectors**.
-2. If **Frame.io** is listed under this plugin (Customize, Plugins, Morrell, Connectors tab), click **Connect** there.
+2. If **Frame.io** is listed under this plugin (Customize, Plugins, Review Skills, Connectors tab), click **Connect** there.
    Otherwise click **+**, choose **Add custom connector**, set the name to `Frame.io` and the URL to `https://mcp.frame.io/v1/mcp`, and click **Add**, then **Connect**.
 3. An Adobe sign-in page opens. Sign in with the **team Frame login** (the same one you use on next.frame.io; ask the agency owner if you don't have it). If it emails a code, the agency owner can read it to you.
 4. Click **Allow**.

@@ -1,10 +1,16 @@
-# Review Skills: Claude QC for final edits
+# Review Skills: AI QC for final edits
 
-Paste a Frame link into Claude and it checks the final edit for basic mistakes: the maths, every number and graph against what's said, spelling and on-screen text, text covering content, stock footage, and the last round's notes. It goes through the Editor SOP "Before you send" checklist and the Reviewer checklist, then gives you a list of fixes with timestamps.
+Checks a final edit for basic mistakes: the maths, every number and graph against what's said, spelling and on-screen text, text covering content, stock footage, and the last round's notes. It runs after your own review. It does not replace it.
 
-It runs after your own review. It does not replace it. Sound, sync, freezes, music and the feel of the intro still need a person, and it always lists those for you.
+## Quickest way: any AI (ChatGPT, Claude, Gemini)
 
-## Install (once)
+1. Open [EDIT-REVIEW-PROMPT.md](EDIT-REVIEW-PROMPT.md), click the copy button (top right of the file), and paste it into a new chat.
+2. It tells you exactly what to send: the video (or screenshots of the graphics) and the script.
+3. You get a list of fixes with timestamps, and what you still need to check yourself.
+
+## Best way on Claude: install it once
+
+Claude can then open Frame links and go through the whole video by itself.
 
 **Claude desktop app or claude.ai**
 1. Open Customize, then Plugins, then Add, then Add marketplace.

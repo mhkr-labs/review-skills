@@ -1,6 +1,44 @@
-# Review Skills
+# Review Skills: Claude QC for final edits
 
-Claude skills for reviewing video edits. First skill: `/review-skills:edit-review`, a QC of a final edit from a Frame.io link before it goes to the client. Claude checks the maths, every number and graph, on-screen text and the edit checklists, and lists what a person still has to watch. It does not replace the edit review.
+Paste a Frame link into Claude and it checks the final edit for basic mistakes: the maths, every number and graph against what's said, spelling and on-screen text, text covering content, stock footage, and the last round's notes. It goes through the Editor SOP "Before you send" checklist and the Reviewer checklist, then gives you a list of fixes with timestamps.
 
-- Claude (claude.ai or desktop app): Customize > Plugins > Add > Add marketplace, paste this repo (owner/name), then add Review Skills.
-- Claude Code: `claude plugin marketplace add <owner>/<repo>` then `claude plugin install review-skills@review-skills`.
+It runs after your own review. It does not replace it. Sound, sync, freezes, music and the feel of the intro still need a person, and it always lists those for you.
+
+## Install (once)
+
+**Claude desktop app or claude.ai**
+1. Open Customize, then Plugins, then Add, then Add marketplace.
+2. Paste `mhkr-labs/review-skills` and add it.
+3. Find **Review Skills** in the list and click Add.
+
+Updates arrive on their own when the checklists change.
+
+**Claude Code**
+- Same Claude account as above? It's already there.
+- Otherwise run:
+  `claude plugin marketplace add mhkr-labs/review-skills`
+  `claude plugin install review-skills@review-skills`
+
+## Connect Frame (once, optional, 2 minutes)
+
+This lets Claude open Frame links and read the comments itself.
+
+1. In Claude: Customize, then Connectors. Connect **Frame.io** (or click +, Add custom connector, name `Frame.io`, URL `https://mcp.frame.io/v1/mcp`).
+2. Sign in with the team Frame login and click Allow.
+3. Set Read-only tools to Always allow.
+
+In Claude Code: run `/mcp`, pick frame-io, Authenticate.
+
+Skip this if you like: just download the video from Frame (720p is enough) and give Claude the file.
+
+## Use it
+
+Best in the **Claude desktop app (Cowork)** or **Claude Code**, because Claude needs to run a small tool to look through the video.
+
+Type `/review-skills:edit-review` or just say "review this edit" and paste:
+- the Frame link (or the downloaded video), and
+- the script it was edited from (the starred script on the card).
+
+It takes a few minutes. You get: fixes with timestamps, things worth a look, and what you still need to check yourself.
+
+In a plain claude.ai chat it can't open a video, so it will ask for screenshots of the graphics plus the script and check the maths from those.
